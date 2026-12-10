@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Multi-Store Order Management System
 
 Next.js + Express + PostgreSQL, all in TypeScript.
@@ -203,3 +204,6 @@ In local development with no `ARCHIVE_TOKEN` set, the endpoint is open.
 - **Metrics and tracing** (Prometheus, OpenTelemetry) and error tracking (Sentry).
 - **Integration and end-to-end tests** against a real database and browser.
 - **Lint and formatting rules** (ESLint, Prettier).
+=======
+# order-management-system
+>>>>>>> 3704098908491b0214908a7693f16228a93fca05
